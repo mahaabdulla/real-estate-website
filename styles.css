@@ -1,0 +1,121 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: white;
+}
+
+/* Custom Navbar */
+.custom-navbar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    background-color: transparent;
+}
+
+.custom-navbar .logo img {
+    width: 80px;
+    height: 80px;
+}
+
+.custom-navbar .nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.custom-navbar .nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.custom-navbar .nav-links li a:hover {
+    color: #cccccc;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    background-image: url('./images/build.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    text-align: center;
+
+    /* Flexbox لتوسيط النصوص */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* محاذاة عمودية في منتصف الهيرو */
+    align-items: center;
+    /* محاذاة أفقية في الوسط */
+}
+
+/* Overlay لتسهيل قراءة النصوص */
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+}
+
+/* محتوى الهيرو فوق التدرج */
+.hero .hero-text {
+    position: relative;
+    z-index: 2;
+    color: white;
+    /* لم نعد بحاجة إلى top و transform عند استخدام Flexbox */
+}
+
+/* Team Images */
+.team-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Contact Section نصفين */
+.contact-image {
+    background-image: url('./images/build.jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 300px;
+    /* ارتفاع الصورة على الجوال */
+}
+
+.contact-image .overlay-text {
+    color: white;
+    padding: 20px;
+}
+
+/* الفورم */
+.contact-form-card {
+    max-width: 500px;
+    width: 100%;
+}
+
+/* ارتفاع الصورة كامل على الشاشات الكبيرة */
+@media (min-width: 768px) {
+    .contact-image {
+        min-height: 100vh;
+    }
+}
+
+.container h2 {
+    color: rgb(21, 21, 159);
+}
